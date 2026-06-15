@@ -19,3 +19,21 @@ user@ubuntu:~$ cat > flag.txt
 ```
 
 When you press <span class="lal">ENTER</span>, linux will go into interactive mode & wait for you to start entering contents. This can be puzzling because the prompt disappear, just simply type your content it will go into the file 
+
+### head
+
+To view just beginning of a file, use file name
+```
+user@ubuntu:~$ head flag.txt
+```
+It will display 10 lines of a file. If you want to see more lines then enter the quantity with a dash
+```
+user@ubuntu:~$ head -20 flag.txt
+```
+
+### nl
+
+Sometimes- there are very long files, we need to display the numbers of lines
+```
+user@ubuntu:~$ nl flag.txt
+```
