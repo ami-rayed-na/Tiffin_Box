@@ -56,3 +56,11 @@ In development faster is great. but VMs are quite slow. VM brings all the things
 >[!tip] In one line
 >VM virtualizes **hardware**, Container virtualizes the **OS** — containers are faster & lighter, VMs are safer & more isolated.
 
+
+### History
+
+- **1979** -- chroot >> The first idea of isolation
+- **2000** -- FreeBSD Jails >> isolates everything
+- **2008** -- LXC >> Linux got containers
+- **2013** -- [[Docker]] >> made it simple and populer
+- 2014 -- Kubernetes >> manage containers at scale
